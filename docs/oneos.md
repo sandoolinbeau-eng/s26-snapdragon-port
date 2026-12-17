@@ -1,5 +1,28 @@
 # Using the port in OneOS
 
+## Important: OneOS 0.5.170 cannot import this port ZIP directly
+
+The OneOS Android app (inspected build `0.5.170`) does **not** have a general
+multi-partition Android ROM ZIP importer:
+
+- Its local image picker (`OpenGz`) accepts a single `.img.gz` and `PrepareJob`
+  unpacks it with `GZIPInputStream`. `ImageIdentifier` then requires the file to
+  match one of OneOS's built-in catalog images by exact size and SHA-256. This
+  port is neither a single system image nor a catalog entry, so OneOS will reject
+  it as "Not a OneOS image" or "Damaged".
+- The `.tar.zst` picker belongs to the OneiOS Apple/iOS image-set flow
+  (`manifest.json` + APFS images), not Android.
+- The only ZIP picker in OneOS is the guest-runtime module importer, limited to
+  runtime module ZIPs (at most 512 MiB) that are not flashed as a system.
+
+Therefore the consolidated `Complete-Bundle.zip` is for **transfer, archival,
+manual flashing, or flashing tools that understand Android images/OTA ZIPs**.
+It cannot be selected in OneOS and made to boot as a local image. Putting the
+port in one ZIP does not change what OneOS's picker accepts. A OneOS-runnable
+build would need to be a single image in a format the app supports (for example
+a catalog `.img.gz` GSI) or OneOS itself would need a custom multi-partition
+importer.
+
 OneOS builds differ in how they import guest images, so this page documents the artifacts
 rather than claiming a specific menu path.
 
