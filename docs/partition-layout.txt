@@ -1,0 +1,268 @@
+Slot 1:
+Metadata version: 10.2
+Metadata size: 2948 bytes
+Metadata max size: 65536 bytes
+Metadata slot count: 3
+Header flags: virtual_ab_device
+Partition table:
+------------------------
+  Name: system_b
+  Group: qti_dynamic_partitions_b
+  Attributes: readonly,updated
+  Extents:
+    0 .. 17586175 linear super 2048
+    17586176 .. 17624215 linear super 17850368
+------------------------
+  Name: odm_b
+  Group: qti_dynamic_partitions_b
+  Attributes: readonly,updated
+  Extents:
+    0 .. 480439 linear super 17936384
+------------------------
+  Name: product_b
+  Group: qti_dynamic_partitions_b
+  Attributes: readonly,updated
+  Extents:
+    0 .. 2865151 linear super 18417664
+    2865152 .. 3099335 linear super 17588224
+------------------------
+  Name: system_dlkm_b
+  Group: qti_dynamic_partitions_b
+  Attributes: readonly,updated
+  Extents:
+    0 .. 16295 linear super 21282816
+------------------------
+  Name: system_ext_b
+  Group: qti_dynamic_partitions_b
+  Attributes: readonly,updated
+  Extents:
+    0 .. 356351 linear super 21389312
+    356352 .. 379799 linear super 17823744
+------------------------
+  Name: vendor_b
+  Group: qti_dynamic_partitions_b
+  Attributes: readonly,updated
+  Extents:
+    0 .. 7221247 linear super 21745664
+    7221248 .. 7237271 linear super 17889280
+------------------------
+  Name: vendor_dlkm_b
+  Group: qti_dynamic_partitions_b
+  Attributes: readonly,updated
+  Extents:
+    0 .. 79871 linear super 29050880
+    79872 .. 81279 linear super 17848320
+------------------------
+  Name: dyndata
+  Group: default
+  Attributes: updated
+  Extents:
+    0 .. 262143 linear super 43769856
+    262144 .. 524287 linear super 43507712
+    524288 .. 786431 linear super 43245568
+    786432 .. 1048575 linear super 42983424
+    1048576 .. 1310719 linear super 42721280
+    1310720 .. 1572863 linear super 42459136
+    1572864 .. 1835007 linear super 42196992
+    1835008 .. 2097151 linear super 41934848
+    2097152 .. 2359295 linear super 41672704
+    2359296 .. 2621439 linear super 41410560
+    2621440 .. 2883583 linear super 41148416
+    2883584 .. 3145727 linear super 40886272
+    3145728 .. 3407871 linear super 40624128
+    3407872 .. 3670015 linear super 40361984
+    3670016 .. 3932159 linear super 40099840
+    3932160 .. 4194303 linear super 39837696
+    4194304 .. 4456447 linear super 39575552
+    4456448 .. 4718591 linear super 39313408
+    4718592 .. 4980735 linear super 39051264
+    4980736 .. 5242879 linear super 38789120
+    5242880 .. 5505023 linear super 38526976
+    5505024 .. 5767167 linear super 38264832
+    5767168 .. 6029311 linear super 38002688
+    6029312 .. 6291455 linear super 37740544
+    6291456 .. 6553599 linear super 37478400
+    6553600 .. 6815743 linear super 37216256
+    6815744 .. 7077887 linear super 36954112
+    7077888 .. 7340031 linear super 36691968
+    7340032 .. 7602175 linear super 36429824
+    7602176 .. 7864319 linear super 36167680
+    7864320 .. 8126463 linear super 35905536
+    8126464 .. 8388607 linear super 35643392
+    8388608 .. 8650751 linear super 35381248
+    8650752 .. 8912895 linear super 35119104
+    8912896 .. 9175039 linear super 34856960
+    9175040 .. 9437183 linear super 34594816
+    9437184 .. 9699327 linear super 34332672
+    9699328 .. 9961471 linear super 34070528
+    9961472 .. 10223615 linear super 33808384
+    10223616 .. 10485759 linear super 33546240
+    10485760 .. 10747903 linear super 33284096
+    10747904 .. 11010047 linear super 33021952
+    11010048 .. 11272191 linear super 32759808
+    11272192 .. 11534335 linear super 32497664
+    11534336 .. 11796479 linear super 32235520
+    11796480 .. 12058623 linear super 31973376
+    12058624 .. 12320767 linear super 31711232
+    12320768 .. 12582911 linear super 31449088
+    12582912 .. 12845055 linear super 31186944
+------------------------
+  Name: system_b-cow
+  Group: cow
+  Attributes: none
+  Extents:
+    0 .. 30719 linear super 17905664
+    30720 .. 120831 linear super 21299200
+    120832 .. 204799 linear super 28966912
+    204800 .. 1483583 linear super 29130752
+------------------------
+  Name: odm_b-cow
+  Group: cow
+  Attributes: none
+  Extents:
+    0 .. 15919 linear super 30410752
+------------------------
+  Name: product_b-cow
+  Group: cow
+  Attributes: none
+  Extents:
+    0 .. 60759 linear super 30427136
+------------------------
+  Name: system_dlkm_b-cow
+  Group: cow
+  Attributes: none
+  Extents:
+    0 .. 18671 linear super 30488576
+------------------------
+  Name: system_ext_b-cow
+  Group: cow
+  Attributes: none
+  Extents:
+    0 .. 189359 linear super 30509056
+------------------------
+  Name: vendor_b-cow
+  Group: cow
+  Attributes: none
+  Extents:
+    0 .. 261063 linear super 30699520
+------------------------
+  Name: vendor_dlkm_b-cow
+  Group: cow
+  Attributes: none
+  Extents:
+    0 .. 15583 linear super 30961664
+------------------------
+Super partition layout:
+------------------------
+super: 2048 .. 17588224: system_b (17586176 sectors)
+super: 17588224 .. 17822408: product_b (234184 sectors)
+super: 17823744 .. 17847192: system_ext_b (23448 sectors)
+super: 17848320 .. 17849728: vendor_dlkm_b (1408 sectors)
+super: 17850368 .. 17888408: system_b (38040 sectors)
+super: 17889280 .. 17905304: vendor_b (16024 sectors)
+super: 17905664 .. 17936384: system_b-cow (30720 sectors)
+super: 17936384 .. 18416824: odm_b (480440 sectors)
+super: 18417664 .. 21282816: product_b (2865152 sectors)
+super: 21282816 .. 21299112: system_dlkm_b (16296 sectors)
+super: 21299200 .. 21389312: system_b-cow (90112 sectors)
+super: 21389312 .. 21745664: system_ext_b (356352 sectors)
+super: 21745664 .. 28966912: vendor_b (7221248 sectors)
+super: 28966912 .. 29050880: system_b-cow (83968 sectors)
+super: 29050880 .. 29130752: vendor_dlkm_b (79872 sectors)
+super: 29130752 .. 30409536: system_b-cow (1278784 sectors)
+super: 30410752 .. 30426672: odm_b-cow (15920 sectors)
+super: 30427136 .. 30487896: product_b-cow (60760 sectors)
+super: 30488576 .. 30507248: system_dlkm_b-cow (18672 sectors)
+super: 30509056 .. 30698416: system_ext_b-cow (189360 sectors)
+super: 30699520 .. 30960584: vendor_b-cow (261064 sectors)
+super: 30961664 .. 30977248: vendor_dlkm_b-cow (15584 sectors)
+super: 31186944 .. 31449088: dyndata (262144 sectors)
+super: 31449088 .. 31711232: dyndata (262144 sectors)
+super: 31711232 .. 31973376: dyndata (262144 sectors)
+super: 31973376 .. 32235520: dyndata (262144 sectors)
+super: 32235520 .. 32497664: dyndata (262144 sectors)
+super: 32497664 .. 32759808: dyndata (262144 sectors)
+super: 32759808 .. 33021952: dyndata (262144 sectors)
+super: 33021952 .. 33284096: dyndata (262144 sectors)
+super: 33284096 .. 33546240: dyndata (262144 sectors)
+super: 33546240 .. 33808384: dyndata (262144 sectors)
+super: 33808384 .. 34070528: dyndata (262144 sectors)
+super: 34070528 .. 34332672: dyndata (262144 sectors)
+super: 34332672 .. 34594816: dyndata (262144 sectors)
+super: 34594816 .. 34856960: dyndata (262144 sectors)
+super: 34856960 .. 35119104: dyndata (262144 sectors)
+super: 35119104 .. 35381248: dyndata (262144 sectors)
+super: 35381248 .. 35643392: dyndata (262144 sectors)
+super: 35643392 .. 35905536: dyndata (262144 sectors)
+super: 35905536 .. 36167680: dyndata (262144 sectors)
+super: 36167680 .. 36429824: dyndata (262144 sectors)
+super: 36429824 .. 36691968: dyndata (262144 sectors)
+super: 36691968 .. 36954112: dyndata (262144 sectors)
+super: 36954112 .. 37216256: dyndata (262144 sectors)
+super: 37216256 .. 37478400: dyndata (262144 sectors)
+super: 37478400 .. 37740544: dyndata (262144 sectors)
+super: 37740544 .. 38002688: dyndata (262144 sectors)
+super: 38002688 .. 38264832: dyndata (262144 sectors)
+super: 38264832 .. 38526976: dyndata (262144 sectors)
+super: 38526976 .. 38789120: dyndata (262144 sectors)
+super: 38789120 .. 39051264: dyndata (262144 sectors)
+super: 39051264 .. 39313408: dyndata (262144 sectors)
+super: 39313408 .. 39575552: dyndata (262144 sectors)
+super: 39575552 .. 39837696: dyndata (262144 sectors)
+super: 39837696 .. 40099840: dyndata (262144 sectors)
+super: 40099840 .. 40361984: dyndata (262144 sectors)
+super: 40361984 .. 40624128: dyndata (262144 sectors)
+super: 40624128 .. 40886272: dyndata (262144 sectors)
+super: 40886272 .. 41148416: dyndata (262144 sectors)
+super: 41148416 .. 41410560: dyndata (262144 sectors)
+super: 41410560 .. 41672704: dyndata (262144 sectors)
+super: 41672704 .. 41934848: dyndata (262144 sectors)
+super: 41934848 .. 42196992: dyndata (262144 sectors)
+super: 42196992 .. 42459136: dyndata (262144 sectors)
+super: 42459136 .. 42721280: dyndata (262144 sectors)
+super: 42721280 .. 42983424: dyndata (262144 sectors)
+super: 42983424 .. 43245568: dyndata (262144 sectors)
+super: 43245568 .. 43507712: dyndata (262144 sectors)
+super: 43507712 .. 43769856: dyndata (262144 sectors)
+super: 43769856 .. 44032000: dyndata (262144 sectors)
+------------------------
+Block device table:
+------------------------
+  Partition name: super
+  First sector: 2048
+  Size: 22544384000 bytes
+  Flags: none
+------------------------
+Group table:
+------------------------
+  Name: default
+  Maximum size: 0 bytes
+  Flags: none
+------------------------
+  Name: qti_dynamic_partitions_b
+  Maximum size: 22540189696 bytes
+  Flags: none
+------------------------
+  Name: cow
+  Maximum size: 0 bytes
+  Flags: none
+------------------------
+---------------
+Snapshot state:
+---------------
+Update state: none
+Using snapuserd: 0
+Using userspace snapshots: 0
+Using io_uring: 0
+Using o_direct: 0
+Using skip_verification: 0
+Cow op merge size (0 for uncapped): 0
+Worker thread count: 0
+Num verification threads: 0
+Verify block size: 0
+Using XOR compression: 1
+Current slot: _b
+Boot indicator: booting from unknown slot
+Rollback indicator: No such file or directory
+Forward merge indicator: No such file or directory
+Source build fingerprint: 

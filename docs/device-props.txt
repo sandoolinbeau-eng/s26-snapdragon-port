@@ -1,0 +1,28 @@
+# Selected properties from target SM-S942U (m1q)
+# captured 2026-12-17
+[ro.board.api_level]: [202504]
+[ro.board.first_api_level]: [202504]
+[ro.board.platform]: [canoe]
+[ro.boot.bootloader]: [S942USQS6BZK4]
+[ro.boot.flash.locked]: [1]
+[ro.boot.hardware]: [qcom]
+[ro.boot.slot_suffix]: [_b]
+[ro.boot.verifiedbootstate]: [green]
+[ro.boot.warranty_bit]: [0]
+[ro.build.fingerprint]: [samsung/m1qsqw/m1q:17/CP2A.260605.016/S942USQS6BZK4_OYN6BZK4:user/release-keys]
+[ro.build.version.release]: [17]
+[ro.build.version.sdk]: [37]
+[ro.build.version.security_patch]: [2026-11-05]
+[ro.hardware]: [qcom]
+[ro.product.brand]: [samsung]
+[ro.product.device]: [m1q]
+[ro.product.manufacturer]: [samsung]
+[ro.product.model]: [SM-S942U]
+[ro.product.name]: [m1qsqw]
+[ro.soc.manufacturer]: [QTI]
+[ro.soc.model]: [SM8850]
+
+# from sysfs
+cores=8
+gpu_model=Adreno840v2
+battery_design_uah=4300000
